@@ -4,6 +4,7 @@ import "@fontsource/space-grotesk/latin-700.css";
 import "./styles.css";
 
 export const metadata = {
+  icons: { icon: "/hype-crashed.png", apple: "/hype-crashed.png" },
   title: "Hype Crashed — Independent Game Studio",
   description: "Meet Hype Crashed, the indie studio behind 10 Billion Apocalypse, a factory automation and survival strategy game."
 };
@@ -13,7 +14,7 @@ import {email} from "./studio";
 export default function Layout({children}) {
   return <html lang="en"><body>
     <header>
-      <a className="brand" href="/"><img src="/icon.svg" width="43" height="34" alt=""/>Hype Crashed</a>
+      <a className="brand" href="/"><img src="/hype-crashed.png" width="64" height="64" alt=""/>Hype Crashed</a>
       <nav>
         <a href="/#games">Games</a>
         <a href="/privacy">Privacy Policy</a>

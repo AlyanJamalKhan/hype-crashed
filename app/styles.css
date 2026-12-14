@@ -7,8 +7,8 @@ a:focus-visible{outline:3px solid #fff;outline-offset:6px}
 header,nav,.brand,.contact,.play,footer,.intro p{display:flex;align-items:center}
 header{position:absolute;top:0;left:0;width:100%;justify-content:space-between;padding:30px 5.6%;z-index:1;background:linear-gradient(#10093761,transparent);text-shadow:0 2px 3px #160b39}
 .brand,h1,h2,h3,.play{font:700 1.65rem 'Pixelify Sans',monospace}
-.brand{gap:13px;letter-spacing:-1px}
-.brand img{filter:drop-shadow(0 3px #301546)}
+.brand{gap:5px;letter-spacing:-1px}
+.brand img{margin:-10px 0 -10px -7px;filter:drop-shadow(0 2px 2px #301546)}
 nav{gap:clamp(22px,3.3vw,64px);font-size:16px;font-weight:700}
 .contact{gap:10px;border:2px solid;border-radius:7px;padding:10px 19px;background:#1c114244}
 .hero{min-height:610px;height:100svh;position:relative;background:url(/dusk.webp) center center/100% 100% no-repeat}
@@ -43,8 +43,8 @@ body:has(.policy){background:linear-gradient(#2c1c68,transparent 470px)}
 }
 @media(max-width:720px){
  header{padding:22px 5%;flex-wrap:wrap;gap:19px}
- .brand{font-size:23px;gap:8px}
- .brand img{width:33px;height:auto}
+ .brand{font-size:23px;gap:3px}
+ .brand img{width:46px;height:auto;margin:-8px 0 -8px -5px}
  nav{font-size:14px;gap:20px}
  .contact{padding:7px 11px;gap:7px}
  .intro p{gap:9px;letter-spacing:0;margin:16px auto 28px}
@@ -59,6 +59,11 @@ body:has(.policy){background:linear-gradient(#2c1c68,transparent 470px)}
  .contact{position:absolute;right:5%;top:19px}
  .hero{background-position:84% center}
  .intro{width:98vw}
+}
+@media(max-width:359px){
+ .brand{font-size:19px}
+ .contact{padding:7px 9px}
+ .contact svg{display:none}
 }
 @media(max-height:640px) and (orientation:landscape){
  header{padding:12px 4%}
