@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#0c0b24;color:#fff9eb;font:500 17px 'Space Grotesk',sans-serif}
+body,h1,h2,h3,p{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{color:#ffd271}
+a:focus-visible{outline:3px solid #fff;outline-offset:6px}
+header,nav,.brand,.contact,.play,footer,.intro p{display:flex;align-items:center}
+header{position:absolute;top:0;left:0;width:100%;justify-content:space-between;padding:30px 5.6%;z-index:1;background:linear-gradient(#10093761,transparent);text-shadow:0 2px 3px #160b39}
+.brand,h1,h2,h3,.play{font:700 1.65rem 'Pixelify Sans',monospace}
+.brand{gap:13px;letter-spacing:-1px}
+.brand img{filter:drop-shadow(0 3px #301546)}
+nav{gap:clamp(22px,3.3vw,64px);font-size:16px;font-weight:700}
+.contact{gap:10px;border:2px solid;border-radius:7px;padding:10px 19px;background:#1c114244}
+.hero{min-height:610px;height:100svh;position:relative;background:url(/dusk.webp) center center/100% 100% no-repeat}
+.intro{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:min(55vw,85vh,960px);text-align:center}
+h1 svg{width:100%;display:block}
+.intro p{justify-content:center;gap:18px;font:700 clamp(18px,1.65vw,30px) 'Pixelify Sans',monospace;margin:1.6vh auto 3.9vh;text-shadow:0 2px #381545,1px 0 4px #621e4c;letter-spacing:1px}
+.intro p:before,.intro p:after{content:'';width:45px;height:10px;background:#ffe0a3;clip-path:polygon(0 40%,78% 40%,78% 25%,84% 25%,84% 0,94% 0,94% 25%,100% 25%,100% 75%,94% 75%,94% 100%,84% 100%,84% 75%,78% 75%,78% 60%,0 60%)}
+.intro p:after{transform:scaleX(-1)}
+.play{width:fit-content;gap:14px;margin:auto;padding:13px 29px 17px;color:#21143e;background:#ffcc58;border:4px solid #25133f;border-radius:9px;box-shadow:inset 0 4px #ffe99b,inset 0 -6px #ee8037,0 5px #25133f;font-size:23px;transition:transform .15s}
+.play:hover{transform:translateY(-3px);background:#ffe389;color:#21143e}
+.play:active{transform:translateY(4px)}
+.down{position:absolute;bottom:3%;left:50%;transform:translateX(-50%);padding:12px;filter:drop-shadow(0 3px #1c1339)}
+#games,.policy,footer{width:min(89%,1150px);margin:auto}
+#games{padding:90px 0 120px}
+h2,.policy h1{font-size:clamp(42px,5vw,72px)}
+article{display:grid;grid-template-columns:1.25fr 1fr;gap:6%;align-items:center;margin-top:45px}
+article img{width:100%;height:auto;border:3px solid #484067;border-radius:8px}
+strong{color:#ffc65a;text-transform:uppercase;font-size:14px;letter-spacing:2px}
+h3{font-size:clamp(32px,3vw,50px);line-height:1;margin-top:14px}
+article p,.policy p{margin:20px 0;color:#dbd8ee;line-height:1.7}
+article p:last-child{color:#b4a4e2;font-size:15px}
+footer{border-top:1px solid #433765;padding:32px 0;gap:30px;color:#d4cceb;font-size:15px;flex-wrap:wrap}
+footer span{margin-right:auto}
+body:has(.policy){background:linear-gradient(#2c1c68,transparent 470px)}
+.policy{max-width:730px;padding:160px 0 90px;overflow-wrap:anywhere}
+.policy h2{font-size:32px;margin-top:42px}
+.policy a{color:#ffce71;text-decoration:underline;text-underline-offset:4px}
+.policy a:hover{color:white}
+@media(max-aspect-ratio:6/5){
+ .hero{background-size:auto 100%;background-position:82% center}
+ .intro{width:min(92vw,760px);top:40%}
+}
+@media(max-width:720px){
+ header{padding:22px 5%;flex-wrap:wrap;gap:19px}
+ .brand{font-size:23px;gap:8px}
+ .brand img{width:33px;height:auto}
+ nav{font-size:14px;gap:20px}
+ .contact{padding:7px 11px;gap:7px}
+ .intro p{gap:9px;letter-spacing:0;margin:16px auto 28px}
+ .intro p:before,.intro p:after{width:26px}
+ .play{font-size:20px;padding:10px 22px 14px}
+ article{grid-template-columns:1fr;gap:30px;margin-top:24px}
+ #games{padding:55px 0}
+ footer{flex-direction:column;align-items:start;gap:14px}
+}
+@media(max-width:560px){
+ nav{width:100%;justify-content:center;gap:36px}
+ .contact{position:absolute;right:5%;top:19px}
+ .hero{background-position:84% center}
+ .intro{width:98vw}
+}
+@media(max-height:640px) and (orientation:landscape){
+ header{padding:12px 4%}
+ .hero{min-height:420px}
+ .intro{width:72svh;top:47%}
+ .intro p{margin:6px 0 12px;font-size:16px}
+ .play{font-size:18px;padding:7px 16px 10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.play{transition:none}}
